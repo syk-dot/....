@@ -1,0 +1,124 @@
+<PE html>
+<html lang="zh-CN">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>个人作品集</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .hero {
+            padding: 8rem 2rem;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+        }
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: white;
+            color: var(--primary-color);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow-md);
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: -3rem;
+            position: relative;
+            z-index: 2;
+        }
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            text-align: center;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .feature-card .icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 1.5rem;
+            color: white;
+        }
+        .feature-card h3 {
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+        .feature-card p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="首页.html">首页</a></li>
+            <li><a href="个人介绍.html">个人介绍</a></li>
+            <li><a href="精选作品.html">精选作品</a></li>
+            <li><a href="作品介绍.html">作品介绍</a></li>
+            <li><a href="联系我们.html">联系我们</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h1>欢迎来到我的个人作品集</h1>
+            <p>这里展示了我的个人信息与代表作品，希望能让你了解更多关于我的设计与创作~</p>
+            <a href="精选作品.html" class="btn">查看作品</a>
+        </div>
+    </div>
+
+    <div class="content-wrapper">
+        <div class="features">
+            <div class="feature-card">
+                <div class="icon">🎨</div>
+                <h3>视觉设计</h3>
+                <p>专业的视觉传达设计能力，打造精美作品</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">✨</div>
+                <h3>创意灵感</h3>
+                <p>从传统文化中汲取灵感，赋予作品独特魅力</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">💡</div>
+                <h3>创新思维</h3>
+                <p>融合传统与现代，创造有温度的视觉作品</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>© 2024 个人作品集 | 用心设计，用爱创作</p>
+    </div>
+</body>
+</html><!DOCTY

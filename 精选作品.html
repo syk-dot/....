@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>精选作品</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .category-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+        .tab {
+            padding: 0.75rem 2rem;
+            border: 2px solid var(--primary-color);
+            background: transparent;
+            color: var(--primary-color);
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+        .tab:hover,
+        .tab.active {
+            background: var(--primary-color);
+            color: white;
+        }
+        .work-card {
+            position: relative;
+            overflow: hidden;
+        }
+        .work-card .overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.9), rgba(118, 75, 162, 0.9));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        .work-card:hover .overlay {
+            opacity: 1;
+        }
+        .overlay h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            transform: translateY(20px);
+            transition: transform 0.3s ease 0.1s;
+        }
+        .overlay p {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            transform: translateY(20px);
+            transition: transform 0.3s ease 0.2s;
+        }
+        .work-card:hover .overlay h3,
+        .work-card:hover .overlay p {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="首页.html">首页</a></li>
+            <li><a href="个人介绍.html">个人介绍</a></li>
+            <li><a href="精选作品.html">精选作品</a></li>
+            <li><a href="作品介绍.html">作品介绍</a></li>
+            <li><a href="联系我们.html">联系我们</a></li>
+        </ul>
+    </nav>
+
+    <div class="content-wrapper">
+        <div class="works-container">
+            <h2>我的精选作品</h2>
+            
+            <div class="category-tabs">
+                <button class="tab active">全部作品</button>
+                <button class="tab">品牌设计</button>
+                <button class="tab">文创产品</button>
+                <button class="tab">UI界面</button>
+            </div>
+
+            <div class="works-grid">
+                <div class="work-card">
+                    <img src="img/作品1.jpg" alt="品牌LOGO设计">
+                    <div class="overlay">
+                        <h3>品牌LOGO设计</h3>
+                        <p>以地方文化为灵感，打造的品牌视觉标识</p>
+                    </div>
+                    <h3>品牌LOGO设计</h3>
+                    <p>以地方文化为灵感，打造的品牌视觉标识。</p>
+                </div>
+                <div class="work-card">
+                    <img src="img/作品2.jpg" alt="文创产品设计">
+                    <div class="overlay">
+                        <h3>文创产品设计</h3>
+                        <p>结合传统纹样与现代审美的文创系列</p>
+                    </div>
+                    <h3>文创产品设计</h3>
+                    <p>结合传统纹样与现代审美的文创系列。</p>
+                </div>
+                <div class="work-card">
+                    <img src="img/作品3.jpg" alt="网页界面设计">
+                    <div class="overlay">
+                        <h3>网页界面设计</h3>
+                        <p>简约风格的个人作品集网页原型</p>
+                    </div>
+                    <h3>网页界面设计</h3>
+                    <p>简约风格的个人作品集网页原型。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>© 2024 个人作品集 | 用心设计，用爱创作</p>
+    </div>
+</body>
+</html>

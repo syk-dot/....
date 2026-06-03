@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <title>作品介绍</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .work-item {
+            position: relative;
+            overflow: hidden;
+        }
+        .work-item .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .tag {
+            padding: 0.3rem 1rem;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            border-radius: 50px;
+            font-size: 0.8rem;
+        }
+        .work-item img {
+            transition: transform 0.4s ease;
+        }
+        .work-item:hover img {
+            transform: scale(1.02);
+        }
+        .work-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(180deg, var(--primary-color), var(--secondary-color));
+            border-radius: 0 5px 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="首页.html">首页</a></li>
+            <li><a href="个人介绍.html">个人介绍</a></li>
+            <li><a href="精选作品.html">精选作品</a></li>
+            <li><a href="作品介绍.html">作品介绍</a></li>
+            <li><a href="联系我们.html">联系我们</a></li>
+        </ul>
+    </nav>
+
+    <div class="content-wrapper">
+        <h1 class="title">个人精选设计作品</h1>
+
+        <div class="works-box">
+            <div class="work-item">
+                <h2>非遗京剧文创设计</h2>
+                <div class="tags">
+                    <span class="tag">传统文化</span>
+                    <span class="tag">文创产品</span>
+                    <span class="tag">品牌设计</span>
+                </div>
+                <img src="img/作品1.jpg" alt="非遗京剧文创设计">
+                <p>本作品以传统京剧非遗文化为设计核心，结合现代审美打造系列文创产品。提取京剧脸谱、服饰、人物造型等传统元素，进行简约化、卡通化创新设计。整体风格古韵十足又清新可爱，涵盖钥匙扣、书签、抱枕、日用摆件等多种品类，将传统戏曲文化融入日常生活，推动传统文化创新传播，兼具艺术性与实用性。</p>
+            </div>
+
+            <div class="work-item">
+                <h2>古今回响主题插画</h2>
+                <div class="tags">
+                    <span class="tag">插画设计</span>
+                    <span class="tag">文化融合</span>
+                    <span class="tag">创意视觉</span>
+                </div>
+                <img src="img/作品2.jpg" alt="古今回响主题插画">
+                <p>这幅插画围绕传统文化与现代科技融合创作，画面融入长城、古建筑代表中华千年底蕴，搭配火箭、高铁、宇航员等现代科技元素。画面层次丰富，色彩协调大气，寓意传统文化薪火相传，现代科技蓬勃发展。古今元素相互呼应碰撞，表达传承经典、奔赴未来的创作思想，整体画面富有视觉冲击力与时代意义。</p>
+            </div>
+
+            <div class="work-item">
+                <h2>云端梦幻城市插画</h2>
+                <div class="tags">
+                    <span class="tag">场景插画</span>
+                    <span class="tag">治愈风格</span>
+                    <span class="tag">数字艺术</span>
+                </div>
+                <img src="img/作品3.jpg" alt="云端梦幻城市插画">
+                <p>作品为治愈系梦幻风格场景插画，打造漂浮于云海之上的理想城市。整体色调清新柔和，建筑错落唯美，云雾环绕氛围感极强。设计灵感源于对美好未来生活的想象，融合自然美景与都市建筑，画风细腻温柔，意境悠远静谧。营造出浪漫、安逸、远离喧嚣的氛围，体现对理想生活与唯美幻境的艺术追求。</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p>© 2024 个人作品集 | 用心设计，用爱创作</p>
+    </div>
+</body>
+</html>
